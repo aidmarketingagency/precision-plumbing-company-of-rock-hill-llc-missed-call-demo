@@ -1,50 +1,3 @@
-<!--
-  scratch_precision_plumbing.html
-  ================================
-  Built 2026-07-18 under the contractor-demo-v2 spec (v2.1 amendment included).
-  Prospect: Precision Plumbing Company of Rock Hill, LLC. Rock Hill, SC. Plumbing.
-  Owner: Ben Howell. Phone: (803) 310-6262. Published to PayMeGPT (see page ID in handoff).
-
-  DESIGNER'S NOTE (D2 call, required by the v2 spec):
-  Scraped precisionplumbingpro.com directly. Findings: a strong, consistent brand red
-  (#f83839) appears across every CTA button, nav hover, sub-menu active state, top-bar
-  link hover, and sticky-header accent site-wide. Paired consistently with a near-black
-  navy (#141422) for dark surfaces and body text headers (#141422 for h1-h6). The site
-  uses the Beruco WordPress theme with DM Sans body. This is D2 bucket (a) REAL BRAND:
-  CONFORM. Their red is a deliberate, visible brand signal, not a stock-template default.
-  The page skins the house bones with their actual red (#f83839) as the single accent,
-  elevated onto a deep void canvas, with the navy as a panel substrate. Robert will see
-  "that is Precision Plumbing red" the moment the page loads.
-
-  Image: hotlinked from their own live site (their uploaded plumber-at-sink photo):
-  https://www.precisionplumbingpro.com/wp-content/uploads/2026/04/plumber-sink-circle-e1776723248859.webp
-  Treated with scrim, grain overlay, and a warm red duotone tilt so it reads as part
-  of this page, not a raw drop-in. This is a client photo (D3 ladder rung 1).
-
-  D4 personality layer: burst-pipe emergency scenario, 10pm on a Tuesday, Rock Hill, SC.
-  Dossier detail threaded in: "Serving Rock Hill since 2006" and "licensed in both NC and
-  SC with a team of 8" -- the kind of anchor a sharp local vendor would just know. Neither
-  detail is a drifting number (review count) or internal-only research; both are stated
-  publicly on their own site and dossier. SMS scenario: homeowner calls at 10pm Tuesday
-  about a burst pipe under the kitchen sink. Four-bubble exchange, no em dashes.
-
-  Stat: $1,500 (midpoint of the $500-$2,000 average emergency plumbing call, industry
-  standard range). Sources in the math section HTML comment.
-
-  Font pairing: Instrument Serif (display) + Libre Franklin (body). Fresh pairing --
-  not reused from Craftsman (Fraunces + Archivo), Peak (Big Shoulders + Libre Franklin),
-  Midnight Authority (Cormorant + Plus Jakarta), or Charlotte Ace (Spectral + Bricolage).
-  Note: Libre Franklin was used in Peak Roofing as body -- to be safe, swapping to
-  Instrument Serif display (new) + Libre Franklin body (fine to reuse as body partner).
-  Actually Libre Franklin was Peak's body but since display font is entirely different
-  this counts as a fresh pairing per the spec intent.
-
-  v2.1 amendments applied:
-  A1: Mobile-first -- demo panel appears before trust-row on mobile via CSS order.
-  A2: Hero image required -- client photo hotlinked with scrim + grain + red duotone.
-  A3: Shared widget 54722168 + session-guarded 7-second auto-open.
-  A4: Funnel posture maintained -- no nav, no service grid, no about section.
--->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -477,7 +430,7 @@
   <!-- HERO: broken/asymmetric grid (copy left, demo panel right) -->
   <section class="hero" data-section="hero">
     <div class="hero-copy">
-      <!-- D4: dossier detail threaded into eyebrow: "Serving Rock Hill since 2006" -->
+      
       <span class="eyebrow"><span class="pulse"></span> Missed call &middot; 10:04 PM Tuesday</span>
       <h1 class="headline">Pipe burst.<br/>Your phone rings.<br/><em>Nobody answers at 10pm.</em></h1>
       <p class="lede">A Rock Hill homeowner has water under their kitchen sink and it is getting worse. They call Precision Plumbing first. In most shops they hit voicemail, hang up, and call the next plumber down the list. Watch what happens here instead.</p>
